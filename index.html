@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>أعمال شفرة المستقبل</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Tahoma;
+    background:#0f172a;
+    color:white;
+}
+
+/* الهيدر */
+header{
+    background:#111827;
+    padding:20px;
+    text-align:center;
+    border-bottom:2px solid #1e293b;
+}
+
+.logo{
+    font-size:35px;
+    color:#00e5ff;
+    font-weight:bold;
+}
+
+/* العنوان */
+.title{
+    text-align:center;
+    font-size:40px;
+    margin:40px 0;
+    color:#00e5ff;
+}
+
+/* الأقسام */
+.container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+    padding:20px 10%;
+}
+
+.card{
+    background:#111827;
+    border:1px solid #1e293b;
+    border-radius:20px;
+    overflow:hidden;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    border-color:#00e5ff;
+}
+
+.card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+.card h2{
+    text-align:center;
+    color:#00e5ff;
+    margin:15px 0;
+}
+
+/* زر التواصل */
+.contact{
+    text-align:center;
+    margin:50px 0;
+}
+
+.contact a{
+    background:#00e5ff;
+    color:black;
+    padding:15px 40px;
+    border-radius:10px;
+    text-decoration:none;
+    font-size:20px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.contact a:hover{
+    transform:scale(1.05);
+}
+</style>
+
+</head>
+<body>
+
+<header>
+    <div class="logo">شفرة المستقبل</div>
+</header>
+
+<h1 class="title">أعمالنا</h1>
+
+<div class="container">
+
+    <!-- برمجة -->
+    <div class="card">
+        <img src="03e38136ab130286064800fbff15ab5a.jpg">
+        <h2>البرمجة</h2>
+    </div>
+
+    <!-- جرافيك -->
+    <div class="card">
+        <img src="WhatsApp Image 2026-04-15 at 12.03.53 AM.jpeg">
+        <h2>الجرافيك</h2>
+    </div>
+
+    <!-- تسويق -->
+    <div class="card">
+        <img src="22b5604eca105ae195aa809dc734d071.jpg">
+        <h2>التسويق</h2>
+    </div>
+
+</div>
+
+<div class="contact">
+    <a href="https://wa.me/201117197823" target="_blank">
+        تواصل معنا عبر واتساب
+    </a>
+</div>
+
+</body>
+</html>
